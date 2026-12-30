@@ -1,0 +1,24 @@
+Three.js (MIT) - see three-LICENSE.txt
+GSAP 3 - Copyright (c) GreenSock. https://gsap.com/standard-license
+Manrope and Cormorant Garamond - see accompanying OFL files.
+
+Poly Haven CC0 assets - https://polyhaven.com/license
+Lemon (mesh, albedo and normal) - https://polyhaven.com/a/lemon
+Lime (mesh, albedo and normal) - https://polyhaven.com/a/food_lime_01
+Rock face (PBR) - https://polyhaven.com/a/rock_face_04
+Marble cliff (PBR) - https://polyhaven.com/a/marble_cliff_01
+Mossy rock (PBR) - https://polyhaven.com/a/mossy_rock
+Bark (PBR) - https://polyhaven.com/a/bark_brown_02
+River stone (mesh, albedo and normal) - https://polyhaven.com/a/rock_09
+Alps Field (HDR lighting) - https://polyhaven.com/a/alps_field
+
+Mint CC0 assets, packed geometry and materials
+https://mint.gg/free-3d-models/ripe-fig
+https://mint.gg/free-3d-models/purple-plum
+https://mint.gg/free-3d-models/blood-orange
+https://mint.gg/free-3d-models/grapefruit-half
+https://mint.gg/free-3d-models/purple-iris-flower
+https://mint.gg/free-3d-models/rosemary-sprig
+
+Physics by cannon-es (MIT) - see cannon-es-LICENSE.txt.
+
